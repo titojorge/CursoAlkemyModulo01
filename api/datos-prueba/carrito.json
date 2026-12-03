@@ -1,0 +1,16 @@
+{
+  "carritoVacio": [],
+  "productoConDescuento": [
+    {
+      "precio": 100,
+      "cantidad": 2,
+      "descuento": 0.1
+    }
+  ],
+  "cantidadNegativa": [
+    {
+      "precio": 50,
+      "cantidad": -1
+    }
+  ]
+}
